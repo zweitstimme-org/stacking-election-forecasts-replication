@@ -1,0 +1,20 @@
+year,popw16p,fatalities_thousands,source_note
+1952,2.40,29.260,Hibbs (2007 MPRA) Table A1 — Korea cumulative at election
+1956,2.89,0.000,Hibbs (2007 MPRA) Table A1 — Eisenhower grace period (inherited Korea)
+1960,0.85,0.000,Hibbs (2007 MPRA) Table A1
+1964,4.21,0.000,Hibbs (2007 MPRA) Table A1
+1968,3.02,28.896,Hibbs (2007 MPRA) Table A1 — Vietnam cumulative at election
+1972,3.62,0.000,Hibbs (2007 MPRA) Table A1 — Nixon grace period (inherited Vietnam)
+1976,1.08,0.414,Hibbs (2007 MPRA) Table A1 — Vietnam tail
+1980,-0.39,0.000,Hibbs (2007 MPRA) Table A1
+1984,3.86,0.000,Hibbs (2007 MPRA) Table A1
+1988,2.27,0.000,Hibbs (2007 MPRA) Table A1
+1992,0.38,0.000,Hibbs (2007 MPRA) Table A1
+1996,1.04,0.000,Hibbs (2007 MPRA) Table A1
+2000,2.36,0.000,Hibbs (2007 MPRA) Table A1
+2004,1.72,1.130,Hibbs (2007 MPRA) Table A1 — Iraq cumulative Oct 2004 (Bush first term)
+2008,0.10,4.217,ROS hibbs.dat growth; OIF cumulative Nov 2008 (~4217; GOP in-party open seat)
+2012,0.95,0.000,ROS hibbs.dat growth; fatalities=0 (Dem in-party; Iraq not attributed to Obama)
+2016,0.50,0.000,FRED Popw16p; fatalities=0 (Dem in-party; no Hibbs war term)
+2020,0.48,0.000,FRED Popw16p; fatalities=0 (Iraq combat ended 2011; no new Hibbs-class war)
+2024,0.13,0.000,FRED Popw16p; fatalities=0 (Afghanistan/Ukraine excluded by Hibbs; Dem in-party)
