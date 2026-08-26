@@ -260,7 +260,9 @@ Exact figure/table numbers in the PDF may shift with manuscript edits; file name
 
 ## References
 
-Please cite the manuscript and the component-model / data sources listed in the article and in `app_us/input/replication_papers/*/README.md`. The Political Analysis Dataverse DOI for this package will be added here upon deposit.
+Please cite the manuscript and the component-model / data sources listed in the article and in `app_us/input/replication_papers/*/README.md`. Public repository: https://github.com/zweitstimme-org/stacking-election-forecasts-replication
+
+The Political Analysis Dataverse DOI for this package will be added here upon deposit.
 
 Social Science Data Editors. Template README for social science replication packages. https://social-science-data-editors.github.io/template_README/
 
