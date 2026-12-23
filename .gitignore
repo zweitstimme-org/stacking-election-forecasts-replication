@@ -1,0 +1,14 @@
+# Generated estimation objects (rebuild with make / Rscript)
+app_us/output/mdl_est/
+app_us/output/logs/
+app_germany/output/mdl_est/
+app_germany/output/dlm_est/
+app_germany/output/data/
+app_germany/output/logs/
+
+# Editor / OS
+.Rhistory
+.RData
+.Rproj.user/
+.DS_Store
+*.pdf.bak

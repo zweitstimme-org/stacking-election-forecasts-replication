@@ -1,0 +1,19 @@
+\begin{tabular}{lrrr}
+\hline
+Model & $L = 8$ (8 el.) & $L = 10$ (6 el.) & $L = 12$ (4 el.) \\
+\hline
+Bayesian stacking ($\alpha = 1$) & 102.84 (2.84) & 77.25 (3.13) & 54.32 (3.21) \\
+Stacking & 102.6 (3.1) & 76.9 (3.3) & 54.3 (3.2) \\
+EBMA (wisdom of crowds) & 102.76 (2.87) & 77.30 (3.13) & 54.43 (3.19) \\
+Pseudo-BMA & 102.78 (3.00) & 77.11 (3.26) & 54.35 (3.22) \\
+Pseudo-BMA+ & 102.94 (2.95) & 77.29 (3.22) & 54.48 (3.18) \\
+Equal weights & 102.22 (2.89) & 76.75 (3.20) & 53.88 (3.36) \\
+Best model so far & 102.27 (3.17) & 76.68 (3.41) & 54.07 (3.35) \\
+Poll-based & 102.80 (3.23) & 77.17 (3.49) & 55.27 (3.17) \\
+Fundamental & 96.05 (3.43) & 71.08 (3.71) & 48.32 (4.12) \\
+\hline
+\emph{Pooled stacking (in sample)} & \emph{103.5 (3.0)} & \emph{77.8 (3.2)} & \emph{55.3 (3.1)} \\
+\hline
+\multicolumn{4}{l}{\footnotesize elpd-LFO (RMSE, ppt), expanding window, averaged over 26 leads.} \\
+\multicolumn{4}{l}{\footnotesize Plain stacking to one decimal: its objective is flat with few elections.} \\
+\end{tabular}

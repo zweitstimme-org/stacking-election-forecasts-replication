@@ -1,0 +1,6 @@
+- polls_btw.Rdata 
+    polls from the zweistimme project until the 2017 election
+- wahlrecht_polls_2024-11-22.Rdata
+    Election polls from Wahlrecht.de 2013- 2024
+- fasttrack_polls_YYYY-MM-DD_to_YYYY-MM-DD.RData
+    Federal polls from https://api.fasttrack29.com (wahlrecht.de provider), created by fetch_fasttrack_polls.R

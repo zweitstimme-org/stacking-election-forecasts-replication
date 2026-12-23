@@ -1,0 +1,21 @@
+\begin{tabular}{@{}l rr rr rr@{}}
+\toprule
+ & \multicolumn{2}{c}{165 days} & \multicolumn{2}{c}{82 days} & \multicolumn{2}{c}{2 days} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}
+ & elpd-LFO & RMSE & elpd-LFO & RMSE & elpd-LFO & RMSE \\
+\midrule
+\multicolumn{7}{@{}l}{\emph{Component forecasts}} \\
+\quad Fundamentals & 71.08 & 3.71 & 71.08 & 3.71 & 71.08 & 3.71 \\
+\quad Polls & 71.25 & 3.95 & 75.87 & 3.75 & 94.45 & 1.90 \\
+\addlinespace
+\multicolumn{7}{@{}l}{\emph{Combinations}} \\
+\quad Bayesian stacking & 71.68 & 3.53 & 75.58 & 3.37 & 93.51 & 1.87 \\
+\quad Stacking & 71.4 & 3.7 & 74.2 & 3.9 & 94.4 & 1.9 \\
+\quad EBMA (wisdom of crowds) & 71.92 & 3.47 & 75.84 & 3.37 & 93.33 & 1.91 \\
+\quad Equal weights & 71.88 & 3.50 & 75.40 & 3.35 & 91.03 & 2.39 \\
+\midrule
+\multicolumn{7}{@{}l}{\emph{Average weight on the poll-based model}} \\
+\quad Bayesian stacking & \multicolumn{2}{c}{0.37} & \multicolumn{2}{c}{0.54} & \multicolumn{2}{c}{0.82} \\
+\quad Stacking & \multicolumn{2}{c}{0.03} & \multicolumn{2}{c}{0.62} & \multicolumn{2}{c}{1.00} \\
+\bottomrule
+\end{tabular}
