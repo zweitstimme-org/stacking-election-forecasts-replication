@@ -18,7 +18,8 @@ Covariates are merged in **`01_prepare_data.R`** (helpers in `R/campbell_trial_h
 | --- | --- |
 | `Forecast2009WebPage.xls` | Campbell website export (Feb 2011); source for 1948–2008 `SEPTPOLL` and `GDPQTR2HALF` |
 | `campbell_election_covariates.csv` | Election-year covariates used by the pipeline |
-| `PS2012Forecast.pdf` | Campbell (2012) PS symposium piece (2012 plug-in documentation) |
+
+The 2012 values are documented in Campbell (2012), *PS* 45(4): 630–634 (not included for copyright reasons): https://doi.org/10.1017/S104909651200090X
 
 ## How we compile the covariates
 

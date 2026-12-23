@@ -1,7 +1,7 @@
 # Abramowitz (2008) time-for-change
 
 **Paper:** Alan I. Abramowitz (2008). “Forecasting the 2008 Presidential Election with the Time-for-Change Model.” *PS* 41(4): 691–695.  
-PDF: `Abramowitz_2008_Time_for_Change_PS.pdf`
+Article (not included for copyright reasons): https://doi.org/10.1017/S1049096508081249
 
 ## Pipeline integration
 

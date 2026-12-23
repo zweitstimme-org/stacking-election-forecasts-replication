@@ -6,6 +6,9 @@ app_germany/output/dlm_est/
 app_germany/output/data/
 app_germany/output/logs/
 
+# Copyrighted articles are not redistributed
+app_us/input/replication_papers/**/*.pdf
+
 # Editor / OS
 .Rhistory
 .RData
